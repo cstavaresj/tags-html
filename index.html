@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Guia completo e prático sobre a utilização de tags HTML, focado em acessibilidade e estrutura semântica para iniciantes e estudantes de desenvolvimento web.">
+    <meta name="keywords" content="HTML, Tags, Desenvolvimento Web, Acessibilidade, Tutorial, Guia, SEO">
+    <meta name="author" content="Carlos Soares">
+    <meta name="robots" content="index, follow">
+    <title>Blog: Utilização de Tags HTML e Acessibilidade</title>
+</head>
+<body>
+
+    <header role="banner">
+        <h1 id="topo">Guia Prático de Tags HTML</h1>
+        <p>Bem-vindo a esta demonstração técnica de elementos de marcação HTML puros. O objetivo desta página é ilustrar como a estrutura semântica funciona nativamente nos navegadores, sem a interferência de Folhas de Estilo em Cascata (CSS) ou scripts de comportamento (JavaScript), garantindo que o conteúdo seja acessível e legível em qualquer dispositivo.</p>
+    </header>
+
+    <hr>
+
+    <nav role="navigation" aria-label="Menu Principal">
+        <h2>Índice</h2>
+        <ul>
+            <li><a href="#secao-titulos" title="Ir para a seção de títulos">1. Títulos (H1 a H6)</a></li>
+            <li><a href="#secao-paragrafo" title="Ir para a seção de parágrafos">2. Parágrafos</a></li>
+            <li><a href="#secao-formatacao" title="Ir para a seção de formatação">3. Formatação de Texto (Mark, Small, I, U, Strong, Del)</a></li>
+            <li><a href="#secao-listas" title="Ir para a seção de listas">4. Listas (OL, UL, LI)</a></li>
+            <li><a href="#secao-links" title="Ir para a seção de links">5. Links (A)</a></li>
+            <li><a href="#secao-posicao" title="Ir para a seção de posição de texto">6. Posição de Texto (Sub, Sup)</a></li>
+            <li><a href="#secao-citacao" title="Ir para a seção de citações">7. Citações (Blockquote)</a></li>
+            <li><a href="#secao-legado" title="Ir para a seção de tags legadas">8. Legado e Abreviações (Font, Abbr)</a></li>
+            <li><a href="#secao-divisao" title="Ir para a seção de divisões">9. Divisões (HR)</a></li>
+        </ul>
+    </nav>
+
+    <hr>
+
+    <main role="main">
+        <article id="secao-titulos">
+            <header>
+                <h2>1. Títulos (Headings)</h2>
+            </header>
+            <p>As tags de cabeçalho, que variam de H1 a H6, são fundamentais para criar a hierarquia lógica da informação em uma página web. O H1 deve ser utilizado apenas uma vez por página para indicar o assunto principal, servindo como o título mais importante para motores de busca (SEO) e tecnologias assistivas. Os níveis subsequentes (H2, H3, etc.) devem ser usados para organizar subseções de forma aninhada, nunca pulando níveis (ex: de H2 para H4) apenas para efeitos visuais.</p>
+            
+            <h1>Este é um H1 (Título Principal da Página)</h1>
+            <h2>Este é um H2 (Título de Seção)</h2>
+            <h3>Este é um H3 (Subtítulo de Seção)</h3>
+            <h4>Este é um H4 (Título de Nível 4)</h4>
+            <h5>Este é um H5 (Título de Nível 5)</h5>
+            <h6>Este é um H6 (O menor nível hierárquico)</h6>
+            
+            <p><a href="#topo" aria-label="Voltar para o topo da página">Voltar ao topo</a></p>
+        </article>
+
+        <hr>
+
+        <article id="secao-paragrafo">
+            <header>
+                <h2>2. Parágrafo (&lt;p&gt;)</h2>
+            </header>
+            <p>A tag de parágrafo é o elemento estrutural mais básico para blocos de texto. Ela instrui o navegador a renderizar o conteúdo com espaçamento vertical automático antes e depois do bloco, separando-o visualmente de outros elementos. Semanticamente, ela agrupa frases relacionadas a uma mesma ideia. É importante notar que pressionar "Enter" no código-fonte não cria uma nova linha na tela; para isso, precisamos envolver cada bloco de texto em sua própria tag de parágrafo.</p>
+            <p><a href="#topo" aria-label="Voltar para o topo da página">Voltar ao topo</a></p>
+        </article>
+
+        <hr>
+
+        <article id="secao-formatacao">
+            <header>
+                <h2>3. Formatação de Texto</h2>
+            </header>
+            
+            <h3>Tag &lt;mark&gt;</h3>
+            <p>A tag mark é utilizada semanticamente para <mark>destacar ou realçar</mark> uma parte do texto que é relevante no contexto atual, similar ao uso de um marcador de texto amarelo em um livro físico. Ela atrai a atenção do usuário para um trecho específico.</p>
+
+            <h3>Tag &lt;small&gt;</h3>
+            <p>Este elemento define um texto menor, que semanticamente representa comentários laterais e letras miúdas, como <small>avisos de direitos autorais, termos legais ou licenças de uso</small>. Não deve ser usado apenas para diminuir a fonte visualmente, mas sim para indicar conteúdo secundário.</p>
+
+            <h3>Tag &lt;i&gt;</h3>
+            <p>A tag aplica um estilo <i>itálico</i> ao texto. Semanticamente, ela deve ser usada para representar uma mudança no tom da voz, termos técnicos, expressões em outros idiomas, nomes de navios ou pensamentos de personagens, diferenciando-se da ênfase simples.</p>
+
+            <h3>Tag &lt;u&gt;</h3>
+            <p>Utilizada para <u>sublinhar</u> o texto. Em HTML moderno, seu uso é semanticamente reservado para anotações não articuladas ou erros ortográficos. Deve-se ter cuidado ao usá-la, pois usuários podem confundir textos sublinhados com hiperlinks.</p>
+
+            <h3>Tag &lt;strong&gt;</h3>
+            <p>Diferente do negrito puramente visual, a tag strong define um texto de <strong>grande importância ou urgência</strong>. Leitores de tela podem alterar a entonação da voz ao ler conteúdos dentro desta tag, indicando que esta parte é crucial para o entendimento.</p>
+
+            <h3>Tag &lt;del&gt;</h3>
+            <p>Esta tag representa um texto que foi <del>excluído</del> ou removido do documento. É frequentemente usada em conjunto com a tag &lt;ins&gt; (inserido) para demonstrar edições, correções ou atualizações em um documento, mostrando o histórico de alterações.</p>
+            
+            <p><a href="#topo" aria-label="Voltar para o topo da página">Voltar ao topo</a></p>
+        </article>
+
+        <hr>
+
+        <article id="secao-listas">
+            <header>
+                <h2>4. Listas</h2>
+            </header>
+            
+            <h3>Lista Não Ordenada (&lt;ul&gt; e &lt;li&gt;)</h3>
+            <p>A lista não ordenada é usada quando a sequência dos itens não altera o significado do conteúdo. Ela agrupa itens relacionados usando marcadores (bullet points):</p>
+            <ul>
+                <li>Item de lista um: Representa um ponto sem ordem específica.</li>
+                <li>Item de lista dois: Outro ponto de igual importância.</li>
+                <li>Item de lista três: Continuação da lista de itens agrupados.</li>
+            </ul>
+
+            <h3>Lista Ordenada (&lt;ol&gt; e &lt;li&gt;)</h3>
+            <p>A lista ordenada é essencial quando a sequência é importante, como em instruções passo a passo, rankings ou procedimentos legais. Os navegadores enumeram os itens automaticamente:</p>
+            <ol>
+                <li>Primeiro passo: Início do procedimento obrigatório.</li>
+                <li>Segundo passo: Etapa intermediária que depende da anterior.</li>
+                <li>Terceiro passo: Conclusão do processo sequencial.</li>
+            </ol>
+            
+            <p><a href="#topo" aria-label="Voltar para o topo da página">Voltar ao topo</a></p>
+        </article>
+
+        <hr>
+
+        <article id="secao-links">
+            <header>
+                <h2>5. Links (&lt;a&gt;)</h2>
+            </header>
+            <p>A âncora é a essência da World Wide Web, permitindo a navegação entre páginas. O atributo 'href' define o destino, enquanto o atributo 'target' define onde o link será aberto. Por exemplo, <a href="https://google.com" target="_blank" rel="noopener noreferrer">clique aqui para ir ao Google</a> (este link abre em nova aba e usa atributos de segurança para proteção).</p>
+            <p><a href="#topo" aria-label="Voltar para o topo da página">Voltar ao topo</a></p>
+        </article>
+
+        <hr>
+
+        <article id="secao-posicao">
+            <header>
+                <h2>6. Subscrito (&lt;sub&gt;) e Sobrescrito (&lt;sup&gt;)</h2>
+            </header>
+            <p>Estas tags alteram a linha de base do texto e reduzem seu tamanho, sendo indispensáveis para a representação correta de notações científicas, matemáticas e fórmulas químicas sem o uso de imagens.</p>
+            <p>Exemplo de Subscrito (H<sub>2</sub>O): O número 2 fica abaixo da linha base, indicando a quantidade de átomos na molécula de água.</p>
+            <p>Exemplo de Sobrescrito (E = mc<sup>2</sup>): O número 2 fica acima da linha base, indicando exponenciação na famosa equação da relatividade.</p>
+            <p><a href="#topo" aria-label="Voltar para o topo da página">Voltar ao topo</a></p>
+        </article>
+
+        <hr>
+
+        <article id="secao-citacao">
+            <header>
+                <h2>7. Citação em Bloco (&lt;blockquote&gt;)</h2>
+            </header>
+            <p>O elemento blockquote indica que o texto contido é uma citação estendida de outra fonte. Visualmente, os navegadores aplicam uma indentação (recuo) nas margens esquerda e direita. Semanticamente, pode-se usar o atributo 'cite' para fornecer a URL da fonte original.</p>
+            <blockquote cite="https://pt.wikipedia.org/wiki/Leonardo_da_Vinci">
+                "A simplicidade é o último grau de sofisticação." - Esta frase é atribuída a Leonardo da Vinci e demonstra o uso de citação longa destacada do fluxo normal do texto.
+            </blockquote>
+            <p><a href="#topo" aria-label="Voltar para o topo da página">Voltar ao topo</a></p>
+        </article>
+
+        <hr>
+
+        <article id="secao-legado">
+            <header>
+                <h2>8. Fonte (&lt;font&gt;) e Abreviação (&lt;abbr&gt;)</h2>
+            </header>
+            
+            <h3>Tag &lt;font&gt; (Obsoleta)</h3>
+            <p>Esta é uma tag legada e depreciada no HTML5. Ela mistura estrutura com apresentação, o que é uma má prática. Estamos mostrando apenas para fins históricos. O correto hoje é usar CSS. Exemplo visual: <font color="red" face="Arial">Este texto usa a tag font para definir cor vermelha e fonte Arial.</font></p>
+
+            <h3>Tag &lt;abbr&gt; (Acessibilidade)</h3>
+            <p>A tag de abreviação é vital para a acessibilidade. Ela permite definir o significado de uma sigla através do atributo 'title'. Ao passar o mouse sobre <abbr title="HyperText Markup Language">HTML</abbr> ou <abbr title="World Wide Web">WWW</abbr>, o navegador ou leitor de tela pode informar ao usuário o significado completo da sigla.</p>
+            
+            <p><a href="#topo" aria-label="Voltar para o topo da página">Voltar ao topo</a></p>
+        </article>
+
+        <hr>
+
+        <article id="secao-divisao">
+            <header>
+                <h2>9. Divisor Horizontal (&lt;hr&gt;)</h2>
+            </header>
+            <p>A tag hr cria uma linha horizontal visível que separa conteúdos. Semanticamente, ela representa uma "quebra temática" entre parágrafos de um artigo ou seções de uma história, indicando uma mudança de assunto dentro do mesmo contexto.</p>
+            <p><a href="#topo" aria-label="Voltar para o topo da página">Voltar ao topo</a></p>
+        </article>
+
+    </main>
+
+    <hr>
+
+    <footer role="contentinfo">
+        <p><small>&copy; 2025 Exemplo de Blog HTML Puro. Todos os direitos reservados.</small></p>
+        <p><small>Desenvolvido para fins educacionais sobre estruturação web.</small></p>
+    </footer>
+
+</body>
+</html>
